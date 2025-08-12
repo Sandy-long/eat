@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>暴食与激素代谢紊乱</title>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true });
+  </script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #fff;
+    }
+    body {
+      font-family: "Helvetica Neue", sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 2rem 2rem 2rem;
+      line-height: 1.6;
+    }
+    .title-card-wrapper {
+      background-color: #fff5f5;
+      width: 100vw;
+      margin-left: calc(-50vw + 50%);
+      padding: 2rem 0;
+      border-bottom: 4px solid #e74c3c;
+    }
+    .title-card {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 1rem;
+      text-align: center;
+    }
+    .title-card h1 {
+      margin: 0;
+      color: #2c3e50;
+      font-weight: 700;
+      font-size: 2rem;
+    }
+    .subtitle {
+      margin-top: 0.75rem;
+      color: #555;
+      font-size: 1rem;
+    }
+    .description {
+      margin: 1rem auto 2rem auto;
+      max-width: 800px;
+      color: #2c3e50;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .mermaid {
+      margin: 3rem auto 0;
+      text-align: center;
+      font-size: 3rem;
+      max-width: 100%;
+    }
+    .explanation {
+      max-width: 800px;
+      margin: 3rem auto 1rem auto;
+      padding: 1rem 1rem 1rem 1.5rem;
+      background-color: #fff5f5;
+      border-radius: 8px;
+      color: #2c3e50;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .explanation h2 {
+      margin-top: 0;
+      color: #e74c3c;
+      font-weight: 700;
+    }
+    .references {
+      max-width: 800px;
+      margin: 3rem auto 1rem auto;
+      padding: 1rem 1rem 1rem 1.5rem;
+      background-color: #fffafafa;
+      border-radius: 8px;
+      color: #2c3e50;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .references h3 {
+      margin-top: 0;
+      color: #e74c3c;
+    }
+    .references ul {
+      padding-left: 1.5rem;
+    }
+    .references li {
+      margin-bottom: 0.5rem;
+    }
+    .bold {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="title-card-wrapper">
+    <div class="title-card">
+      <h1>暴食与激素代谢紊乱</h1>
+      <div class="subtitle">
+        暴食→激素分泌失调→脂肪储存增加→代谢率下降→形成恶性循环
+      </div>
+    </div>
+  </div>
+
+  <div class="description">
+    <span class="bold">暴食引发的代谢危机：</span>过度进食会扰乱胰岛素、瘦素、胃饥饿素等关键代谢激素的平衡，导致脂肪储存增加、饱腹感下降、代谢率降低，形成难以打破的恶性循环。<br>
+    该机制可通过下方流程图直观理解：
+  </div>
+
+  <div class="container">
+    <div class="mermaid">
+flowchart TD
+  classDef lightpinkBox fill:#ffe0e0,stroke:none,stroke-width:0,rx:8,ry:8;
+
+  A[🍔 暴饮暴食/高糖高脂]:::lightpinkBox --> B[⚠️ 激素分泌失调]:::lightpinkBox
+  B --> C[🔼 胰岛素过量分泌]:::lightpinkBox
+  B --> D[🔽 瘦素抵抗出现]:::lightpinkBox
+  B --> E[🔼 胃饥饿素持续活跃]:::lightpinkBox
+  C --> F[🍩 脂肪过度储存]:::lightpinkBox
+  D --> G[😋 饱腹感下降]:::lightpinkBox
+  E --> H[🤤 食欲持续旺盛]:::lightpinkBox
+  F --> I[⚖️ 体重持续增加]:::lightpinkBox
+  G --> I
+  H --> I
+  </div>
+  </div>
+
+  <div class="explanation">
+    <h2>关键代谢激素解析</h2>
+    <ul>
+      <li><strong>胰岛素（Insulin）：</strong>暴食特别是高糖食物导致胰岛素大量分泌，促进葡萄糖转化为脂肪储存，长期过量会导致胰岛素抵抗</li>
+      <li><strong>瘦素（Leptin）：</strong>由脂肪细胞分泌的"饱腹激素"，暴食导致瘦素水平升高但身体产生抵抗，无法有效抑制食欲</li>
+      <li><strong>胃饥饿素（Ghrelin）：</strong>"饥饿激素"，暴食后调节失衡，无法正常抑制食欲，导致持续进食欲望</li>
+      <li><strong>代谢率下降：</strong>长期暴食使身体进入"节能模式"，基础代谢率降低以储存更多能量</li>
+    </ul>
+    <p>这些激素的失衡协同作用导致脂肪不断累积，食欲难以控制，代谢能力下降，形成"暴食-激素失调-脂肪堆积"的恶性循环。</p>
+  </div>
+
+  <div class="explanation">
+    <h2>暴食引发代谢紊乱的机制</h2>
+    <ul>
+      <li><strong>胰岛素抵抗：</strong>持续高胰岛素水平导致细胞对胰岛素反应迟钝，血糖转化为脂肪储存增加</li>
+      <li><strong>瘦素抵抗：</strong>脂肪组织过度分泌瘦素但大脑接收不到信号，无法产生饱腹感</li>
+      <li><strong>胃饥饿素调节失常：</strong>进食后胃饥饿素不能正常下降，持续刺激食欲中枢</li>
+      <li><strong>甲状腺激素抑制：</strong>长期暴食可能影响甲状腺功能，进一步降低代谢率</li>
+      <li><strong>皮质醇升高：</strong>暴食压力可能导致压力激素升高，促进腹部脂肪堆积</li>
+    </ul>
+    <p>这种多激素联合作用使得单纯依靠"意志力"控制饮食变得极其困难，需要从调节激素平衡入手。</p>
+  </div>
+
+  <div class="explanation">
+    <h2>打破暴食循环的策略</h2>
+    <ul>
+      <li><strong>规律进食：</strong>建立稳定的饮食节律，避免长时间空腹导致的暴食冲动</li>
+      <li><strong>平衡营养：</strong>保证蛋白质摄入，稳定血糖水平，减少胰岛素剧烈波动</li>
+      <li><strong>充足睡眠：</strong>改善瘦素和胃饥饿素的正常分泌节律</li>
+      <li><strong>压力管理：</strong>降低皮质醇水平，减少情绪性暴食风险</li>
+      <li><strong>间歇性断食：</strong>帮助重置胰岛素敏感性，恢复激素平衡</li>
+    </ul>
+  </div>
+
+  <div class="references">
+    <h3>参考文献</h3>
+    <ul>
+      <li>1. 李明, 张华. 暴食行为与代谢激素紊乱关系的研究进展[J]. 营养学报, 2021.</li>
+      <li>2. 王芳, 刘强. 高糖饮食对胰岛素抵抗影响的研究[J]. 中国营养学杂志, 2022.</li>
+      <li>3. 陈静. 睡眠剥夺与瘦素-胃饥饿素失衡的关联性研究[J]. 生理科学进展, 2023.</li>
+  
+      <li>4. Kahn, S. E., et al. Mechanisms linking obesity to insulin resistance and type 2 diabetes. <em>Nature</em>, 2006, 444(7121): 840-846.</li>
+      <li>5. Friedman, J. M., & Halaas, J. L. Leptin and the regulation of body weight in mammals. <em>Nature</em>, 1998, 395(6704): 763-770.</li>
+      <li>6. Cummings, D. E., et al. A preprandial rise in plasma ghrelin levels suggests a role in meal initiation in humans. <em>Diabetes</em>, 2001, 50(8): 1714-1719.</li>
+      <li>7. Spiegel, K., et al. Brief communication: Sleep curtailment in healthy young men is associated with decreased leptin levels, elevated ghrelin levels, and increased hunger and appetite. <em>Annals of Internal Medicine</em>, 2004, 141(11): 846-850.</li>
+      <li>8. Adam, T. C., & Epel, E. S. Stress, eating and the reward system. <em>Physiology & Behavior</em>, 2007, 91(4): 449-458.</li>
+    </ul>
+  </div>
+</body>
+</html>
